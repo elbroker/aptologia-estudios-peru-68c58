@@ -1,4 +1,4 @@
-# Estudios de vivienda: Perú (907 estudios abiertos de Aptología)
+# Estudios de vivienda: Perú (908 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-peru-68c58/
 
@@ -10,6 +10,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Alquiler de vivienda de 2 habitaciones en San Borja, Lima (Perú): mediana S/ 2.525 (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-2-habitaciones-alquiler-san-borja-lima-peru.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-alquiler-san-borja-lima-peru> |
 | [Alquiler de vivienda de 2 habitaciones en San Isidro, Lima (Perú): mediana S/ 4.200 para 115 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-2-habitaciones-alquiler-san-isidro-lima-peru.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-alquiler-san-isidro-lima-peru> |
 | [Alquiler de vivienda de 2 habitaciones en San Miguel, Lima (Perú): mediana S/ 1.775 para 65 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-2-habitaciones-alquiler-san-miguel-lima-peru.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-alquiler-san-miguel-lima-peru> |
+| [Alquiler de vivienda de 2 habitaciones en Surquillo, Lima (Perú): mediana S/ 2.200 para 60 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-2-habitaciones-alquiler-surquillo-lima-peru.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-alquiler-surquillo-lima-peru> |
 | [Alquiler de vivienda de 3 habitaciones en Arequipa (Perú): mediana S/ 3.555 para 170 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-3-habitaciones-alquiler-arequipa-peru.html) | <https://www.aptologia.com/estudios/precio-3-habitaciones-alquiler-arequipa-peru> |
 | [Alquiler de vivienda de 3 habitaciones en Barranco, Lima (Perú): mediana S/ 5.807 para 180 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-3-habitaciones-alquiler-barranco-lima-peru.html) | <https://www.aptologia.com/estudios/precio-3-habitaciones-alquiler-barranco-lima-peru> |
 | [Alquiler de vivienda de 3 habitaciones en Jesús María, Lima (Perú): mediana S/ 2.850 para 90 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-3-habitaciones-alquiler-jesus-maria-lima-peru.html) | <https://www.aptologia.com/estudios/precio-3-habitaciones-alquiler-jesus-maria-lima-peru> |
