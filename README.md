@@ -1,4 +1,4 @@
-# Estudios de vivienda: Perú (1062 estudios abiertos de Aptología)
+# Estudios de vivienda: Perú (1063 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-peru-68c58/
 
@@ -253,6 +253,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Casas en venta en San Isidro, Lima (Perú): precio mediano S/ 3.885.000, S/ 9.190 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-casas-venta-san-isidro-lima-peru.html) | <https://www.aptologia.com/estudios/precio-casas-venta-san-isidro-lima-peru> |
 | [Casas en venta en San Juan de Lurigancho, Lima (Perú): precio mediano S/ 695.400, S/ 3.469 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-casas-venta-san-juan-de-lurigancho-lima-peru.html) | <https://www.aptologia.com/estudios/precio-casas-venta-san-juan-de-lurigancho-lima-peru> |
 | [Casas en venta en San Juan de Miraflores, Lima (Perú): precio mediano S/ 591.349, S/ 3.500 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-casas-venta-san-juan-de-miraflores-lima-peru.html) | <https://www.aptologia.com/estudios/precio-casas-venta-san-juan-de-miraflores-lima-peru> |
+| [Casas en venta en San Martín de Porres, Lima (Perú): precio mediano S/ 618.750, S/ 3.730 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-casas-venta-san-martin-de-porres-lima-peru.html) | <https://www.aptologia.com/estudios/precio-casas-venta-san-martin-de-porres-lima-peru> |
 | [Casas en venta en San Miguel, Lima (Perú): precio mediano S/ 1.140.000, S/ 6.113 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-casas-venta-san-miguel-lima-peru.html) | <https://www.aptologia.com/estudios/precio-casas-venta-san-miguel-lima-peru> |
 | [Casas en venta en Santiago de Surco, Lima (Perú): precio mediano S/ 2.017.544, S/ 6.740 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-casas-venta-santiago-de-surco-lima-peru.html) | <https://www.aptologia.com/estudios/precio-casas-venta-santiago-de-surco-lima-peru> |
 | [Casas en venta en Villa María del Triunfo, Lima (Perú): precio mediano S/ 339.500, S/ 2.430 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/precio-casas-venta-villa-maria-del-triunfo-lima-peru.html) | <https://www.aptologia.com/estudios/precio-casas-venta-villa-maria-del-triunfo-lima-peru> |
