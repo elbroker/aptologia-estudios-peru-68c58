@@ -1,4 +1,4 @@
-# Estudios de vivienda: Perú (1122 estudios abiertos de Aptología)
+# Estudios de vivienda: Perú (1123 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-peru-68c58/
 
@@ -626,6 +626,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Callao (Perú) vs Cuenca (Ecuador): Cuenca (Ecuador) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/comparar-venta-callao-pe-vs-cuenca-ec.html) | <https://www.aptologia.com/estudios/comparar-venta-callao-pe-vs-cuenca-ec> |
 | [Venta en Callao (Perú) vs Curitiba (Brasil): Curitiba (Brasil) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/comparar-venta-callao-pe-vs-curitiba-br.html) | <https://www.aptologia.com/estudios/comparar-venta-callao-pe-vs-curitiba-br> |
 | [Venta en Callao (Perú) vs Câmara de Lobos (Portugal): Câmara de Lobos (Portugal) es 4,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/comparar-venta-callao-pe-vs-camara-de-lobos-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-callao-pe-vs-camara-de-lobos-pt> |
+| [Venta en Callao (Perú) vs Córdoba (España): Córdoba (España) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/comparar-venta-callao-pe-vs-cordoba-es.html) | <https://www.aptologia.com/estudios/comparar-venta-callao-pe-vs-cordoba-es> |
 | [Venta en Callao (Perú) vs De la Costa (Argentina): De la Costa (Argentina) es 2,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/comparar-venta-callao-pe-vs-de-la-costa-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-callao-pe-vs-de-la-costa-ar> |
 | [Venta en Callao (Perú) vs Dijon (Francia): Dijon (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/comparar-venta-callao-pe-vs-dijon-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-callao-pe-vs-dijon-fr> |
 | [Venta en Callao (Perú) vs Exaltación de la Cruz (Argentina): Exaltación de la Cruz (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-peru-68c58/comparar-venta-callao-pe-vs-exaltacion-de-la-cruz-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-callao-pe-vs-exaltacion-de-la-cruz-ar> |
